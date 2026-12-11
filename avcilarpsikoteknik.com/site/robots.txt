@@ -1,0 +1,4 @@
+User-Agent: *
+Allow: /
+
+Sitemap: https://avcilarpsikoteknik.com/sitemap.xml

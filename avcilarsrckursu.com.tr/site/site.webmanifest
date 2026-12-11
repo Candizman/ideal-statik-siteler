@@ -1,0 +1,26 @@
+{
+  "name": "Avcılar ve İstanbul İdeal Kariyer Psikoteknik",
+  "short_name": "İdeal Kariyer SRC",
+  "description": "MEB onaylı SRC belgesi, psikoteknik, ÜDY, ODY eğitimi.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#1e3a8a",
+  "orientation": "portrait-primary",
+  "lang": "tr",
+  "categories": ["education"],
+  "icons": [
+    {
+      "src": "/favicon.png",
+      "sizes": "32x32",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
